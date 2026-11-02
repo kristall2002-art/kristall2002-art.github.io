@@ -1,0 +1,7 @@
+# Служебный корень сайтов kristall2002-art.github.io: поисковики читают robots.txt только отсюда.
+# Карты сайтов добавляют темы-владельцы своих сайтов, по одной строке Sitemap.
+User-agent: *
+Allow: /
+
+# Карта Парк Аватар
+Sitemap: https://kristall2002-art.github.io/avatar-park-map/sitemap.xml
