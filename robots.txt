@@ -5,3 +5,24 @@ Allow: /
 
 # Карта Парк Аватар
 Sitemap: https://kristall2002-art.github.io/avatar-park-map/sitemap.xml
+
+# Выписки ЕГРН
+Sitemap: https://kristall2002-art.github.io/egrn-plan-spb/sitemap.xml
+
+# Ввод в эксплуатацию
+Sitemap: https://kristall2002-art.github.io/vvod-spb/sitemap.xml
+
+# Справки КГИОП
+Sitemap: https://kristall2002-art.github.io/kgiop-spravki/sitemap.xml
+
+# Акт дымоходов
+Sitemap: https://kristall2002-art.github.io/akt-dymohod-site/sitemap.xml
+
+# Инсоляция и КЕО
+Sitemap: https://kristall2002-art.github.io/keo-insolyacia-site/sitemap.xml
+
+# Сонник
+Sitemap: https://kristall2002-art.github.io/sonnik-web/sitemap.xml
+
+# Элина Рихтер
+Sitemap: https://kristall2002-art.github.io/elinarihter/sitemap.xml
